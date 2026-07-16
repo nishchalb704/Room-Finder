@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "city": "Hyderabad",
+    "owner": "Ramesh Kumar",
+    "phone": "9876543210",
+    "rent": 8000,
+    "bedrooms": 2,
+    "area": "Kukatpally",
+    "availableFrom": "2026-08-01",
+    "availableTo": "2027-01-01",
+    "description": "Spacious 2BHK near metro station, ideal for students and working professionals."
+  },
+  {
+    "id": 2,
+    "city": "Delhi",
+    "owner": "Sunita Sharma",
+    "phone": "9123456780",
+    "rent": 12000,
+    "bedrooms": 1,
+    "area": "Karol Bagh",
+    "availableFrom": "2026-07-20",
+    "availableTo": "2026-12-20",
+    "description": "Fully furnished 1BHK, close to markets and public transport."
+  },
+  {
+    "id": 3,
+    "city": "Mumbai",
+    "owner": "Amit Deshmukh",
+    "phone": "9988776655",
+    "rent": 18000,
+    "bedrooms": 2,
+    "area": "Andheri East",
+    "availableFrom": "2026-09-01",
+    "availableTo": "2027-03-01",
+    "description": "Well-ventilated room with attached bathroom, near railway station."
+  },
+  {
+    "id": 4,
+    "city": "Pune",
+    "owner": "Priya Joshi",
+    "phone": "9765432109",
+    "rent": 9500,
+    "bedrooms": 1,
+    "area": "Kothrud",
+    "availableFrom": "2026-08-15",
+    "availableTo": "2027-02-15",
+    "description": "Quiet neighborhood, suitable for students, walking distance to college."
+  },
+  {
+    "id": 5,
+    "city": "Bangalore",
+    "owner": "Suresh Reddy",
+    "phone": "9012345678",
+    "rent": 15000,
+    "bedrooms": 3,
+    "area": "Whitefield",
+    "availableFrom": "2026-08-05",
+    "availableTo": "2027-01-05",
+    "description": "Large 3BHK close to IT parks, best for working professionals sharing rent."
+  },
+  {
+    "id": 6,
+    "city": "Balaghat",
+    "owner": "Nischal",
+    "phone": "7879628400",
+    "rent": 4500,
+    "bedrooms": 2,
+    "area": "Kalipuli chauk",
+    "availableFrom": "2026-07-15",
+    "availableTo": "2026-11-30",
+    "description": "well maintained"
+  }
+]

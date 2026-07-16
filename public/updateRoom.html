@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Update Room - RoomFinder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">RoomFinder</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="addRoom.html">Add Room</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="form-box">
+      <h2>Update Room Details</h2>
+
+      <!-- Hidden field to keep track of which room we're editing -->
+      <form id="updateRoomForm">
+        <input type="hidden" id="roomId" name="roomId" />
+
+        <div class="form-group">
+          <label for="city">City</label>
+          <input type="text" id="city" name="city" required />
+        </div>
+
+        <div class="form-group">
+          <label for="owner">Owner Name</label>
+          <input type="text" id="owner" name="owner" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" required />
+        </div>
+
+        <div class="form-group">
+          <label for="rent">Rent (per month)</label>
+          <input type="number" id="rent" name="rent" required />
+        </div>
+
+        <div class="form-group">
+          <label for="bedrooms">Bedrooms</label>
+          <input type="number" id="bedrooms" name="bedrooms" required />
+        </div>
+
+        <div class="form-group">
+          <label for="area">Area / Locality</label>
+          <input type="text" id="area" name="area" required />
+        </div>
+
+        <div class="form-group">
+          <label for="availableFrom">Available From</label>
+          <input type="date" id="availableFrom" name="availableFrom" required />
+        </div>
+
+        <div class="form-group">
+          <label for="availableTo">Available To</label>
+          <input type="date" id="availableTo" name="availableTo" required />
+        </div>
+
+        <div class="form-group">
+          <label for="description">Description</label>
+          <textarea id="description" name="description" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Save Changes</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="updateRoom.js"></script>
+</body>
+</html>

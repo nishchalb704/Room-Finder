@@ -1,0 +1,15 @@
+{
+  "name": "roomfinder",
+  "version": "1.0.0",
+  "description": "A simple room rental listing platform built with Node.js, Express, and vanilla JS.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["roomfinder", "express", "nodejs", "rooms"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

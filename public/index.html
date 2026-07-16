@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoomFinder - Find Your Room</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">RoomFinder</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="addRoom.html">Add Room</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- Search Section -->
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search rooms by city (e.g. Pune)" />
+      <button class="btn btn-primary" id="searchBtn">Search</button>
+      <button class="btn btn-secondary" id="clearBtn">Clear</button>
+    </div>
+
+    <!-- Rooms will be dynamically inserted here by script.js -->
+    <div class="rooms-grid" id="roomsContainer">
+      <!-- Room cards go here -->
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
